@@ -22,7 +22,7 @@
     "@wolff/contracts": "workspace:*",
     "@wolff/core": "workspace:*",
     "@wolff/database": "workspace:*",
-    "@sparticuz/chromium": "153.0.0",
+    "@sparticuz/chromium": "158.0.1",
     "@upstash/qstash": "2.12.0",
     "bullmq": "6.3.10",
     "ioredis": "6.0.0",
